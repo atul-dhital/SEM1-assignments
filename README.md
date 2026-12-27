@@ -1,4 +1,6 @@
-# SEM1-assignments — repository guide
+# SEM1-assignments
+
+**Last Updated:** 2026-12-18
 
 ## Audit scope
 
